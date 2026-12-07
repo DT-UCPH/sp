@@ -25,6 +25,8 @@ Text-Fabric Dataset of the Samaritan Pentateuch. Zenodo.
 https://doi.org/10.5281/zenodo.7734632
 
 You can also refer to specific versions of the dataset.
+
+The dataset is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). See [LICENSE](LICENSE) for the full text.
  
 ### The CACCHT project: Creating Annotated Corpora of Classical Hebrew Text
 
