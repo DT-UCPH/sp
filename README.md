@@ -46,6 +46,16 @@ word var_ft_type=conjunction_waw
 
 The comparison scripts are in [scripts/tal_florentin](scripts/tal_florentin).
 
+### Samaritan reading tradition
+
+The Samaritan reading-tradition transcription is from Ze'ev Ben-Hayyim, *The Literary and Oral Tradition of Hebrew and Aramaic amongst the Samaritans, Vol. IV: The Words of the Pentateuch* (Jerusalem: The Academy of the Hebrew Language, 1977), used with the permission of the Academy of the Hebrew Language.
+
+<div dir="rtl" lang="he">
+
+עברית: התעתיק של מסורת הקריאה השומרונית לקוח מתוך: זאב בן־חיים, עברית וארמית נוסח שומרון, כרך ד: מלי תורה (ירושלים: האקדמיה ללשון העברית, תשל"ז), ומובא ברשות האקדמיה ללשון העברית.
+
+</div>
+
 ## Get started
 
 This data can be processed by Text-Fabric.
