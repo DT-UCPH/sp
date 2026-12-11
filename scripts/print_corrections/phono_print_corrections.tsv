@@ -1,0 +1,216 @@
+book	chapter	verse	word_in_verse	sp_consonants	nodes	old_phono	new_phono	printed_reading	page	note
+Exodus	12	50	1	ויעשׂו	442081,442082	w,yēššu	w,yāššu	wyāššu	416	first vowel ā, not ē
+Deuteronomy	21	3	6	ולקחו	512312,512313	w,lēqā̊ʾu	w,lēqāʾu	wlēqāʾu	540	second vowel ā, not ā̊
+Exodus	22	4	7	ושׁלח	447538,447539	w,šaila	w,šalla	wšalla	425	ll misread as il
+Exodus	25	18	1	ועשׂית	449133,449134	w,assita	w,aššītå	waššītå	428	šš misread as s
+Exodus	25	23	1	ועשׂית	449244,449245	w,assita	w,aššītå	waššītå	428	šš misread as s
+Exodus	25	24	5	ועשׂית	449264,449265	wa,ssita	w,aššītå	waššītå	428	šš misread as s
+Leviticus	12	6	7	תביא	465653	nībi	tībi	tībi	457	t misread as n
+Deuteronomy	26	2	6	תביא	514631	nībi	tībi	tībi	544	t misread as n
+Deuteronomy	31	23	11	תביא	518663	nībi	tībi	tībi	551	t misread as n
+Deuteronomy	17	3	1	וילך	510471,510472	w,yā̊iåk	w,yā̊låk	wyā̊låk	537	l misread as i; page added by check
+Genesis	40	13	4	ישׂא	427719	yišēša	yišša	yišša	391	šš misread as šēš; page added by check
+Genesis	40	19	4	ישׂא	427845	yišēša	yišša	yišša	391	šš misread as šēš; page added by check
+Exodus	20	7	14	ישׂא	446167	yišēša	yišša	yišša	423	šš misread as šēš; page added by check
+Exodus	19	4	7	ואשׂא	445592,445593	w,iēšša	w,išša	wišša	422	spurious ē; page added by check
+Deuteronomy	1	12	2	אשׂא	500415	iēšša	išša	išša	519	spurious ē; page added by check
+Exodus	40	20	2	ויתן	459039,459040	w,yitən	w,yittən	wyittən	445	tt misread as t; page added by check
+Leviticus	14	17	6	יתן	467407	yitən	yittən	yittən	460	tt misread as t; page added by check
+Exodus	40	33	7	ויתן	459276,459277	w,yittəu	w,yittən	wyittən	446	n misread as u; page added by check
+Leviticus	8	24	5	ויתן	463402,463403	w,yittəu	w,yittən	wyittən	453	n misread as u; page added by check
+Numbers	22	5	1	וישׁלח	491196,491197	w,yēēšalla	w,yēšalla	wyēšalla	502	ē doubled; page added by check
+Numbers	31	6	1	וישׁלח	496255,496256	w,yēēšalla	w,yēšalla	wyēšalla	511	ē doubled; page added by check
+Leviticus	16	26	1	והמשׁלח	469529,469530,469531	w,ā̊,mēšalla	w,ā̊,mšalla	wā̊mšalla	463	
+Deuteronomy	11	15	6	ושׂבעת	507405,507406	w,šā'bā̊t	w,šā'bāt	wšā'bāt	532	
+Exodus	25	18	6	תעשׂה	449139	tessi	tēšši	tēšši	428	
+Leviticus	16	5	5	יקח	469042	yiuqa	yiqqa	yiqqa	462	
+Genesis	48	20	6	יברך	433316	yibbå�råk	yibbårråk	yibbårråk	400	unreadable glyph; print yibbårråk; page added by check
+Genesis	48	20	7	ישׂראל	433317	yi	yišrā̊ʾəl	yišrā̊ʾəl	400	reading split across two words; page added by check
+Genesis	48	20	8	לאמר	433318,433319	š,rā̊ʾəl	�,�	�	400	no reading in print (SP-only word); marked unreadable so it is excluded; SP has לאמר twice (before בך and after ישראל); the print reads only the first (līmor). Correct that this word has no printed reading.
+Genesis	5	25	1	ויחי	407892,407893	w,ī	w,yī	wyī	357	
+Genesis	5	30	1	ויחי	407967,407968	w,ī	w,yī	wyī	357	
+Genesis	11	22	1	ויחי	410789,410790	w,ī	w,yī	wyī	362	
+Exodus	20	4	2	תעשׂה	446093	tēšēši	tēšši	tēšši	423	
+Exodus	26	5	8	תעשׂה	449622	tēšēši	tēšši	tēšši	429	
+Exodus	29	39	4	תעשׂה	452464	tēšēši	tēšši	tēšši	434	
+Deuteronomy	16	21	12	תעשׂה	510413	tēēšēši	tēšši	tēšši	537	
+Numbers	1	33	1	פקדיהם	476712	fqādīyyimma	fēqādīyyimma	fēqādīyyimma	477	
+Numbers	1	37	1	פקדיהם	476773	fqādīyyimma	fēqādīyyimma	fēqādīyyimma	477	
+Numbers	1	39	1	פקדיהם	476805	fqādīyyimma	fēqādīyyimma	fēqādīyyimma	477	
+Numbers	1	41	1	פקדיהם	476837	fqādīyyimma	fēqādīyyimma	fēqādīyyimma	477	
+Numbers	1	43	1	פקדיהם	476869	fqādīyyimma	fēqādīyyimma	fēqādīyyimma	477	
+Numbers	3	22	8	פקדיהם	477906	fqādīyyimma	fēqādīyyimma	fēqādīyyimma	479	
+Exodus	26	11	1	ועשׂית	449748,449749	w,ašēšītå	w,aššītå	waššītå	429	
+Exodus	26	18	1	ועשׂית	449875,449876	w,ašēšītå	w,aššītå	waššītå	429	
+Deuteronomy	17	10	1	ועשׂית	510654,510655	w,ašēšītå	w,aššītå	waššītå	537	
+Genesis	39	11	7	לעשׂות	427243,427244	l,āēšēšot	l,āššot	lāššot	390	
+Numbers	33	56	4	לעשׂות	498793,498794	l,āšēšot	l,āššot	lāššot	515	
+Numbers	22	2	8	עשׂה	491140	ʿā̊ša	ʿāša	ʿāša	502	
+Deuteronomy	11	4	2	עשׂה	507138	ʿā̊ša	ʿāša	ʿāša	531	
+Numbers	9	14	5	ועשׂה	482692,482693	w,ā̊ša	w,āša	wāša	487	
+Deuteronomy	31	4	1	ועשׂה	518120,518121	w,ā̊ša	w,āša	wāša	550	
+Exodus	15	26	3	שׁמע	443645	ēšāma	šāma	šāma	419	
+Genesis	38	20	12	האשׁה	426786,426787	ā̊,ʾišēša	ā̊,ʾišša	ā̊ʾišša	389	spurious ē next to š
+Genesis	39	5	20	יהוה	427100	ēšēmå	šēmå	šēmå	390	spurious ē next to š
+Genesis	39	7	5	ותשׂא	427146,427147	w,tiēšēša	w,tišša	wtišša	390	spurious ē next to š
+Genesis	39	9	17	אעשׂה	427202	ēšēši	ēšši	ēšši	390	spurious ē next to š
+Genesis	39	12	1	ותתפשׂהו	427258,427259	w,titfā̊ēšēʾu	w,titfā̊šēʾu	wtitfā̊šēʾu	390	spurious ē next to š
+Genesis	40	12	6	שׁלשׁת	427709	ēšēlā̊šåt	šēlā̊šåt	šēlā̊šåt	391	spurious ē next to š
+Genesis	40	17	6	מעשׂה	427814	māšēši	māšši	māšši	391	spurious ē next to š
+Genesis	41	27	17	שׁני	428438	ēšēni	šēni	šēni	392	spurious ē next to š
+Genesis	41	47	5	השׂבע	428805,428806	ašē,šāba	aš,šāba	aššāba	392	spurious ē next to š
+Genesis	41	55	20	תעשׂון	428970	tēšēšon	tēššon	tēššon	393	spurious ē next to š
+Genesis	42	26	1	וישׂאו	429480,429481	w,yišēšāʾu	w,yiššāʾu	wyiššāʾu	394	spurious ē next to š
+Genesis	42	32	1	שׁנים	429580	ēšēnəm	šēnəm	šēnəm	394	spurious ē next to š
+Genesis	43	2	14	ושׁברו	429769,429770	w,ēšēbā̊ru	w,šēbā̊ru	wšēbā̊ru	394	spurious ē next to š
+Exodus	1	15	11	השׁנית	434567,434568	ašē,šēnət	aš,šēnət	aššēnət	403	spurious ē next to š
+Exodus	1	21	7	ויעשׂ	434681,434682	w,yāēš	w,yāš	wyāš	403	spurious ē next to š
+Exodus	12	4	19	השׂה	441121,441122	aš,ēši	aš,ši	ašši	414	spurious ē next to š
+Exodus	12	51	6	יהוה	442106	ēšēmå	šēmå	šēmå	416	spurious ē next to š
+Exodus	14	14	1	יהוה	442868	ēšēmå	šēmå	šēmå	417	spurious ē next to š
+Exodus	16	29	3	יהוה	444290	ēšēmå	šēmå	šēmå	420	spurious ē next to š
+Exodus	18	8	7	עשׂה	444940	ʿāēša	ʿāša	ʿāša	421	spurious ē next to š
+Exodus	18	24	28	יהוה	445352	ēšēmå	šēmå	šēmå	422	spurious ē next to š
+Exodus	23	17	1	שׁלשׁ	448195	ēšēlåš	šēlåš	šēlåš	427	spurious ē next to š
+Exodus	23	24	8	כמעשׂיהם	448342,448343	kā̊,māēššīyyimma	kā̊,māššīyyimma	kā̊māššīyyimma	427	spurious ē next to š
+Exodus	25	22	9	שׁני	449228	ēšēni	šēni	šēni	428	spurious ē next to š
+Exodus	25	32	10	ושׁלשׁה	449392,449393	w,ēšēlā̊ša	w,šēlā̊ša	wšēlā̊ša	429	spurious ē next to š
+Exodus	26	6	2	חמשׁים	449640	ēmišēšəm	ēmiššəm	ēmiššəm	429	spurious ē next to š
+Exodus	30	37	6	תעשׂו	453042	tēšēšu	tēššu	tēššu	435	spurious ē next to š
+Exodus	34	30	13	מגשׁת	455291,455292	mig,gišēšåt	mig,giššåt	miggiššåt	439	spurious ē next to š
+Exodus	35	6	5	ושׁשׁ	455486,455487	w,šēš	w,šeš	wšeš	439	spurious ē next to š; Print has wšeš (plain e, no macron), as proposed.
+Exodus	35	7	5	תחשׁים	455496	tāšēšəm	tāššəm	tāššəm	439	spurious ē next to š
+Leviticus	1	9	14	ליהוה	459550,459551	al,ēšēmå	al,šēmå	alšēmå	447	spurious ē next to š
+Leviticus	4	27	15	תעשׂיהן	460987	tiyyāēšīyyinna	tiyyāšīyyinna	tiyyāšīyyinna	449	spurious ē next to š
+Leviticus	5	24	5	ישׁבע	461726	yišēšāba	yiššāba	yiššāba	451	spurious ē next to š
+Leviticus	8	29	16	יהוה	463566	ēšēmå	šēmå	šēmå	454	spurious ē next to š
+Leviticus	9	18	7	השׁלמים	464083,464084	�,ēšēlamməm	aš,šēlamməm	aššēlamməm	455	spurious ē next to š
+Leviticus	10	2	9	יהוה	464277	ēšēmå	šēmå	šēmå	455	spurious ē next to š
+Leviticus	10	6	31	יהוה	464386	ēšēmå	šēmå	šēmå	455	spurious ē next to š
+Leviticus	10	8	2	יהוה	464408	ēšēmå	šēmå	šēmå	455	spurious ē next to š
+Leviticus	13	5	4	השׁביעי	465838,465839	aš,ēšē'bī	aš,šē'bī	aššē'bī	458	spurious ē next to š
+Leviticus	19	37	8	ועשׂיתם	471130,471131	w,ašēšītimma	w,aššītimma	waššītimma	466	spurious ē next to š
+Leviticus	21	16	2	יהוה	471942	ēšēmå	šēmå	šēmå	467	spurious ē next to š
+Leviticus	25	8	16	תשׁע	473991	tišēša	tišša	tišša	471	spurious ē next to š
+Leviticus	27	3	10	שׁנה	475663	ēšēna	šēna	šēna	474	spurious ē next to š
+Numbers	2	33	9	יהוה	477545	ēšēmå	šēmå	šēmå	478	spurious ē next to š
+Numbers	3	16	6	יהוה	477829	ēšēmå	šēmå	šēmå	479	spurious ē next to š
+Numbers	3	18	2	שׁמות	477846	ēšēmot	šēmot	šēmot	479	spurious ē next to š
+Numbers	4	11	11	תחשׁ	478637	tāēš	tāš	tāš	480	spurious ē next to š
+Numbers	5	29	6	אשׁה	480027	išēša	išša	išša	482	spurious ē next to š
+Numbers	5	30	13	האשׁה	480046,480047	ā̊,ʾišēša	ā̊,ʾišša	ā̊ʾišša	482	spurious ē next to š
+Numbers	6	4	6	יעשׂה	480134	iyyāēši	iyyāši	iyyāši	483	spurious ē next to š
+Numbers	6	17	5	שׁלמים	480380	ēšēlamməm	šēlamməm	šēlamməm	483	spurious ē next to š
+Numbers	7	87	12	שׁנה	481845	ēšēna	šēna	šēna	486	spurious ē next to š
+Numbers	7	89	20	שׁני	481910	ēšēni	šēni	šēni	486	spurious ē next to š
+Numbers	11	26	9	השׁני	484112,484113	aš,ēšēni	aš,šēni	aššēni	490	spurious ē next to š
+Numbers	13	1	2	יהוה	484666	ēšēmå	šēmå	šēmå	491	spurious ē next to š
+Numbers	14	16	11	נשׁבע	485699	nišēšāba	niššāba	niššāba	492	spurious ē next to š
+Numbers	17	22	6	יהוה	488122	ēšēmå	šēmå	šēmå	497	spurious ē next to š
+Numbers	18	26	25	המעשׂר	488825,488826	am,māšēšår	am,māššår	ammāššår	498	spurious ē next to š
+Numbers	19	2	6	יהוה	488955	ēšēmå	šēmå	šēmå	498	spurious ē next to š
+Numbers	19	19	11	השׁביעי	489369,489370	aš,ēšē'bī	aš,šē'bī	aššē'bī	499	spurious ē next to š
+Numbers	21	6	5	הנחשׁים	490375,490376	an,nāšēšəm	an,nāššəm	annāššəm	501	spurious ē next to š
+Numbers	21	9	11	הנחשׁ	490459,490460	an',nāēš	an',nāš	an'nāš	501	spurious ē next to š
+Numbers	22	22	17	ושׁני	491573,491574	w,ēšēni	w,šēni	wšēni	503	spurious ē next to š
+Numbers	22	31	9	יהוה	491766	ēšēmå	šēmå	šēmå	503	spurious ē next to š
+Numbers	24	7	10	ותתנשׂא	492621,492622	w,titnašēša	w,titnašša	wtitnašša	504	spurious ē next to š
+Numbers	24	9	2	שׁכב	492642	ēšēkəb	šēkəb	šēkəb	504	spurious ē next to š
+Numbers	25	3	7	יהוה	492964	ēšēmå	šēmå	šēmå	505	spurious ē next to š
+Numbers	29	17	12	שׁנה	495503	ēšēna	šēna	šēna	510	spurious ē next to š
+Numbers	29	36	6	ליהוה	495788,495789	al,ēšēmå	al,šēmå	alšēmå	510	spurious ē next to š
+Numbers	31	29	8	יהוה	496838	ēšēmå	šēmå	šēmå	512	spurious ē next to š
+Numbers	31	47	22	יהוה	497119	ēšēmå	šēmå	šēmå	512	spurious ē next to š
+Numbers	35	34	15	יהוה	499887	ēšēmå	šēmå	šēmå	517	spurious ē next to š
+Numbers	36	10	7	עשׂו	500125	ʿāēšu	ʿāšu	ʿāšu	518	spurious ē next to š
+Deuteronomy	1	23	6	שׁנים	500655	ēšēnəm	šēnəm	šēnəm	520	spurious ē next to š
+Deuteronomy	1	43	8	יהוה	501031	ēšēmå	šēmå	šēmå	520	spurious ē next to š
+Deuteronomy	2	9	16	ירשׁה	501316	yā̊riēšēša	yā̊rišša	yā̊rišša	521	spurious ē next to š
+Deuteronomy	3	6	4	עשׂינו	501998	ʿašēšīnu	ʿaššīnu	ʿaššīnu	522	spurious ē next to š
+Deuteronomy	31	4	2	יהוה	518122	ēšēmå	šēmå	šēmå	550	spurious ē next to š
+Genesis	41	9	2	שׂר	428094	ēšår	šår	šår	391	spurious ē before š
+Genesis	41	10	9	שׂר	428117	ēšår	šår	šår	391	spurious ē before š
+Genesis	41	24	2	השׁבלים	428355,428356	a,ēšsabbēləm	aš,šabbēləm	aššabbēləm	392	spurious ē before š; Print has ašsabbēləm (typo; same verse later prints aššabbēləm). Normalized to aššabbēləm.
+Genesis	41	27	1	ושׁבע	428411,428412	w,ēšā̊ba	w,šā̊ba	wšā̊ba	392	spurious ē before š
+Genesis	43	8	6	שׁלח	429878	ēšalla	šalla	šalla	394	spurious ē before š
+Genesis	46	13	6	ושׁמרון	431803,431804	w,ēšimron	w,šimron	wšimron	398	spurious ē before š
+Genesis	48	14	17	שׂכל	433164	ēšakkəl	šakkəl	šakkəl	400	spurious ē before š
+Exodus	5	8	8	שׁלשׁום	436561	ēšalšom	šalšom	šalšom	407	spurious ē before š
+Exodus	9	10	13	שׁחין	439210	ēšāʾən	šāʾən	šāʾən	411	spurious ē before š
+Exodus	11	2	16	ושׂמלות	440742,440743	w,ēšā̊mā̊lot	w,šā̊mā̊lot	wšā̊mā̊lot	414	spurious ē before š
+Exodus	12	30	18	שׁם	441741	ēšamma	šamma	šamma	415	spurious ē before š
+Exodus	14	7	2	שׁשׁ	442700	ēšaš	šaš	šaš	417	spurious ē before š
+Exodus	25	14	8	לשׂאת	449092,449093	al',ēšāt	al',šāt	al'šāt	428	spurious ē before š
+Exodus	26	15	6	שׁטים	449839	ēšiṭṭəm	šiṭṭəm	šiṭṭəm	429	spurious ē before š
+Exodus	27	18	11	שׁשׁ	450698	ēšeš	šeš	šeš	431	spurious ē before š
+Exodus	29	42	15	שׁם	452538	ēšamma	šamma	šamma	434	spurious ē before š
+Exodus	31	13	9	שׁבתתי	453259	ēšabbētūti	šabbētūti	šabbētūti	435	spurious ē before š
+Exodus	31	15	8	שׁבתון	453312	ēšåbbā̊ton	šåbbā̊ton	šåbbā̊ton	435	spurious ē before š
+Exodus	34	28	14	שׁתה	455231	ēšā̊tå	šā̊tå	šā̊tå	439	spurious ē before š
+Exodus	37	25	6	שׁטים	457222	ēšiṭṭəm	šiṭṭəm	šiṭṭəm	442	spurious ē before š
+Exodus	38	26	4	השׁקל	457752,457753	ā̊,ēšqəl	ā̊,šqəl	ā̊šqəl	443	spurious ē before š
+Leviticus	8	31	15	ושׁם	463633,463634	w,ēšamma	w,šamma	wšamma	454	spurious ē before š
+Leviticus	8	33	14	שׁבעת	463681	ēšā̊'bāt	šā̊'bāt	šā̊'bāt	454	spurious ē before š
+Leviticus	14	9	17	שׂערו	467208	ēšāru	šāru	šāru	460	spurious ē before š
+Leviticus	16	22	10	ושׁלח	469462,469463	w,ēšalla	w,šalla	wšalla	463	spurious ē before š
+Leviticus	18	13	6	שׁאר	470295	ēšā̊r	šā̊r	šā̊r	464	spurious ē before š
+Leviticus	25	6	2	שׁבת	473937	ēšåbbåt	šåbbåt	šåbbåt	471	spurious ē before š
+Numbers	3	18	7	ושׁמעי	477852,477853	w,ēšāmāʾi	w,šāmāʾi	wšāmāʾi	479	spurious ē before š
+Numbers	7	19	13	שׁבעים	480890	ēšā̊'bīm	šā̊'bīm	šā̊'bīm	484	spurious ē before š
+Numbers	7	35	17	שׁדיאור	481109	ēšā̊diyyor	šā̊diyyor	šā̊diyyor	484	spurious ē before š
+Numbers	14	36	3	שׁלח	486063	ēšalla	šalla	šalla	493	spurious ē before š
+Numbers	16	29	14	שׁלחני	487558	ēšallāni	šallāni	šallāni	496	spurious ē before š
+Numbers	17	18	2	שׁם	488036	ēšam	šam	šam	497	spurious ē before š
+Numbers	19	16	17	שׁבעת	489291	ēšā̊'bāt	šā̊'bāt	šā̊'bāt	499	spurious ē before š
+Numbers	21	20	52	שׁמעך	490759	ēšā'māk	šā'māk	šā'māk	501	spurious ē before š
+Numbers	22	37	6	שׁלח	491910	ēšalla	šalla	šalla	503	spurious ē before š
+Numbers	26	20	5	לשׁלה	493529,493530	al,ēšīlå	al,šīlå	alšīlå	506	spurious ē before š
+Numbers	26	27	5	שׁשׁים	493630	ēšiššəm	šiššəm	šiššəm	506	spurious ē before š
+Numbers	31	38	8	ושׁבעים	496990,496991	w,ēšā̊'bīm	w,šā̊'bīm	wšā̊'bīm	512	spurious ē before š
+Deuteronomy	1	45	6	שׁמע	501078	ēšāma	šāma	šāma	520	spurious ē before š
+Deuteronomy	4	26	19	שׁמה	503130	ēšamma	šamma	šamma	524	spurious ē before š
+Deuteronomy	7	12	7	ושׁמרתם	505142,505143	w,ēšā̊mårtimma	w,šā̊mårtimma	wšā̊mårtimma	527	spurious ē before š
+Deuteronomy	16	18	1	שׁפטים	510344	ēšūfā̊ṭəm	šūfā̊ṭəm	šūfā̊ṭəm	537	spurious ē before š
+Genesis	39	22	15	אשׁר	427471	ēēšår	ēšår	ēšår	390	ē doubled
+Genesis	40	5	13	אשׁר	427585	ēēšår	ēšår	ēšår	390	ē doubled
+Genesis	42	18	7	עשׂו	429322	ēēšu	ēšu	ēšu	393	ē doubled
+Genesis	46	6	6	אשׁר	431696	ēēšår	ēšår	ēšår	398	ē doubled
+Exodus	5	11	6	אשׁר	436621,436622	miyy,ēēšår	miyy,ēšår	miyyēšår	407	ē doubled
+Exodus	14	13	10	ישׁועת	442846	yēēšuwwåt	yēšuwwåt	yēšuwwåt	417	ē doubled
+Exodus	24	1	16	השׁתחויתם	448545,448546	w,ēēštā̊bbītimma	w,ēštā̊bbītimma	wēštā̊bbītimma	427	ē doubled
+Exodus	25	26	12	אשׁר	449298	ēēšår	ēšår	ēšår	428	ē doubled
+Exodus	26	4	11	תעשׂה	449601	tēēšši	tēšši	tēšši	429	ē doubled
+Exodus	26	35	26	תעשׂה	450206	tēēšši	tēšši	tēšši	430	ē doubled
+Exodus	31	11	11	יעשׂו	453241	yēēššu	yēššu	yēššu	435	ē doubled
+Exodus	39	39	7	אשׁר	458613	ēēšår	ēšår	ēšår	445	ē doubled
+Leviticus	6	20	2	אשׁר	462134	ēēšår	ēšår	ēšår	451	ē doubled
+Leviticus	9	7	23	אשׁר	463884,463885	kā̊,ʾēēšår	kā̊,ʾēšår	kā̊ʾēšår	454	ē doubled
+Leviticus	10	1	19	אשׁר	464259	ēēšår	ēšår	ēšår	455	ē doubled
+Leviticus	11	11	9	תשׁקצו	464896	tēēšåqqēṣu	tēšåqqēṣu	tēšåqqēṣu	456	ē doubled
+Leviticus	23	36	4	אשׁה	473278	ēēši	ēši	ēši	470	ē doubled
+Leviticus	25	41	12	ישׁוב	474577	yēēšob	yēšob	yēšob	472	ē doubled
+Leviticus	26	40	8	אשׁר	475477	ēēšår	ēšår	ēšår	474	ē doubled
+Numbers	3	26	7	אשׁר	477958	ēēšår	ēšår	ēšår	479	ē doubled
+Numbers	5	3	4	תשׁלחו	479436	tēēšallāʾu	tēšallāʾu	tēšallāʾu	482	ē doubled
+Numbers	5	9	4	קדשׁי	479566	qā̊dēēši	qā̊dēši	qā̊dēši	482	ē doubled
+Numbers	13	19	3	אשׁר	484858	ēēšår	ēšår	ēšår	491	ē doubled
+Numbers	13	19	5	ישׁב	484860	yēēšə�	yēšəb	yēšəb	491	ē doubled; unreadable final glyph read in print
+Numbers	13	24	9	אשׁר	484989	ēēšår	ēšår	ēšår	491	ē doubled
+Numbers	13	33	77	אשׁר	485298	ēēšår	ēšår	ēšår	492	ē doubled
+Numbers	14	12	4	אעשׂה	485589,485590	w,ēēšši	w,ēšši	wēšši	492	ē doubled
+Numbers	14	29	13	אשׁר	485938	ēēšår	ēšår	ēšår	493	ē doubled
+Numbers	19	14	12	אשׁר	489251	ēēšår	ēšår	ēšår	499	ē doubled
+Numbers	20	24	15	אשׁר	490147	ēēšår	ēšår	ēšår	500	ē doubled
+Numbers	21	15	1	אשׁר	490621	ēēšår	ēšår	ēšår	501	ē doubled
+Numbers	22	2	7	אשׁר	491139	ēēšår	ēšår	ēšår	502	ē doubled
+Numbers	24	14	9	יעשׂה	492753	yēēšši	yēšši	yēšši	505	ē doubled
+Numbers	25	4	11	ישׁוב	492982,492983	w,yēēšob	w,yēšob	wyēšob	505	ē doubled
+Numbers	30	8	11	אשׁר	496008	ēēšår	ēšår	ēšår	511	ē doubled
+Numbers	31	23	5	אשׁ	496705,496706	b,ēēš	b,ēš	bēš	512	ē doubled
+Numbers	32	4	2	אשׁר	497349	ēēšår	ēšår	ēšår	513	ē doubled
+Deuteronomy	1	36	11	אשׁר	500899	ēēšår	ēšår	ēšår	520	ē doubled
+Deuteronomy	2	26	1	אשׁלחה	501629,501630	w,ēēšal'lā	w,ēšal'lā	wēšal'lā	521	ē doubled
+Deuteronomy	5	14	7	תעשׂה	503894	tēēšši	tēšši	tēšši	525	ē doubled
+Deuteronomy	12	2	10	אשׁר	507830	ēēšår	ēšår	ēšår	532	ē doubled
+Deuteronomy	25	9	17	אשׁר	514438	ēēšår	ēšår	ēšår	544	ē doubled
+Deuteronomy	29	12	14	אשׁר	517156,517157,517158	w,kā̊,ʾēēšår	w,kā̊,ʾēšår	wkā̊ʾēšår	549	ē doubled

@@ -493,7 +493,7 @@ def test_grammar_note_page(ref, g_cons, index, start):
 #U+FFFD marks a glyph in the Ben-Hayyim scan that the decoder could not read. 7.4.1 fills in 429 of
 #the 1,099 words; the other 670 are listed in review/phono_fffd_7.4.1.tsv for reading by eye.
 #Lower the maximum whenever readings from the review list are added.
-MAX_PHONO_FFFD = 670
+MAX_PHONO_FFFD = 669
 
 def test_phono_transcr_fffd_does_not_increase():
     assert sum('\ufffd' in (F.phono_transcr.v(w) or '') for w in F.otype.s('word')) <= MAX_PHONO_FFFD
@@ -506,3 +506,27 @@ def test_phono_transcr_fffd_does_not_increase():
 ])
 def test_phono_transcr_fffd_filled_in(ref, g_cons, index, phono):
     assert F.phono_transcr.v(word_in_verse(ref, g_cons, index)) == phono
+
+#Decoding errors in phono_transcr corrected against the printed page (data version 7.5.1)
+#See scripts/print_corrections/phono_print_corrections.tsv.
+@pytest.mark.parametrize('ref, g_cons, index, phono', [
+    (('Exodus', 12, 50), 'J<FW', 0, 'yāššu'),
+    (('Leviticus', 12, 6), 'TBJ>', 0, 'tībi'),
+    (('Genesis', 39, 5), 'JHWH', 0, 'šēmå'),
+    (('Exodus', 20, 4), 'T<FH', 0, 'tēšši'),
+    (('Numbers', 1, 33), 'PQDJHM', 0, 'fēqādīyyimma'),
+    (('Genesis', 41, 24), 'CBLJM', 0, 'šabbēləm'),
+    (('Genesis', 48, 20), 'JBRK', 0, 'yibbårråk'),
+    (('Genesis', 39, 22), '>CR', 0, 'ēšår'),
+    (('Numbers', 13, 19), 'JCB', 0, 'yēšəb'),
+])
+def test_phono_transcr_print_corrections(ref, g_cons, index, phono):
+    assert F.phono_transcr.v(word_in_verse(ref, g_cons, index)) == phono
+
+def test_phono_transcr_no_spurious_e_next_to_shin():
+    #The decoder's most frequent error: ēšē for š, as in ēšēmå for šēmå.
+    assert not [w for w in F.otype.s('word') if (F.phono_transcr.v(w) or '').startswith('ēšē')]
+
+def test_phono_transcr_no_doubled_e_before_shin():
+    #Second most frequent error: ēēš for ēš, as in ēēšår for ēšår.
+    assert not [w for w in F.otype.s('word') if 'ēēš' in (F.phono_transcr.v(w) or '')]
