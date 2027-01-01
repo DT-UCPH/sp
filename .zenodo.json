@@ -1,0 +1,37 @@
+{
+  "title": "DT-UCPH/sp: The CACCHT Samaritan Pentateuch",
+  "upload_type": "dataset",
+  "description": "The Samaritan Pentateuch in Text-Fabric format, with word-level annotations in BHSA style, phrase and clause (atom) boundaries and phrase features. The text was provided by the Samaritanus project, Halle-Wittenberg, directed by Stefan Schorch. Part of the CACCHT project.",
+  "creators": [
+    {
+      "name": "Højgaard, Christian Canu",
+      "affiliation": "Fjellhaug International University College",
+      "orcid": "0000-0002-1855-1017"
+    },
+    {
+      "name": "Naaijer, Martijn",
+      "affiliation": "University of Zurich",
+      "orcid": "0009-0006-3325-0614"
+    },
+    {
+      "name": "de Oliveira Cantanhêde, Saulo"
+    }
+  ],
+  "license": "cc-by-nc-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Samaritan Pentateuch",
+    "Hebrew",
+    "Samaritans",
+    "Text-Fabric",
+    "linguistic annotation",
+    "CACCHT"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/DT-UCPH/sp",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
