@@ -491,9 +491,9 @@ def test_grammar_note_page(ref, g_cons, index, start):
 
 #Unreadable glyphs (U+FFFD) in phono_transcr (data version 7.4.1)
 #U+FFFD marks a glyph in the Ben-Hayyim scan that the decoder could not read. 7.4.1 fills in 429 of
-#the 1,099 words; the other 670 are listed in review/phono_fffd_7.4.1.tsv for reading by eye.
-#Lower the maximum whenever readings from the review list are added.
-MAX_PHONO_FFFD = 669
+#the 1,099 words; the other 670 were read by eye (review/phono_fffd_7.4.1.tsv) and added in 7.5.2.
+#The 2 that are left are the word nodes of the second L>MR in Gen 48:20, which the print does not have.
+MAX_PHONO_FFFD = 2
 
 def test_phono_transcr_fffd_does_not_increase():
     assert sum('\ufffd' in (F.phono_transcr.v(w) or '') for w in F.otype.s('word')) <= MAX_PHONO_FFFD
@@ -506,6 +506,39 @@ def test_phono_transcr_fffd_does_not_increase():
 ])
 def test_phono_transcr_fffd_filled_in(ref, g_cons, index, phono):
     assert F.phono_transcr.v(word_in_verse(ref, g_cons, index)) == phono
+
+#Glyphs read by eye in the scan (data version 7.5.2)
+@pytest.mark.parametrize('ref, g_cons, index, phono', [
+    (('Genesis', 4, 3), 'QJN', 0, 'qen'),
+    (('Genesis', 4, 4), 'HBL', 0, 'ēbəl'),
+    (('Leviticus', 9, 18), 'H', 0, 'aš'),
+    (('Numbers', 13, 19), 'JCB', 0, 'yēšəb'),
+])
+def test_phono_transcr_manual_readings(ref, g_cons, index, phono):
+    assert F.phono_transcr.v(word_in_verse(ref, g_cons, index)) == phono
+
+#Corrections after a second check in the scan (data version 7.5.2), see review/phono_corrections_7.5.2.tsv
+@pytest.mark.parametrize('ref, g_cons, index, phono', [
+    (('Genesis', 5, 1), 'DMWT', 0, 'dēmot'),
+    (('Exodus', 9, 31), 'PCTH', 0, 'fišta'),
+    (('Exodus', 9, 31), 'PCTH', 1, 'fišta'),
+    (('Exodus', 4, 14), 'MCH', 0, 'mūši'),
+    (('Numbers', 11, 26), 'MXNH', 1, 'mā̊ni'),
+    (('Numbers', 25, 14), 'JFR>L', 0, 'yišrā̊ʾəl'),
+    (('Deuteronomy', 8, 20), 'GWJM', 0, 'guwwəm'),
+])
+def test_phono_transcr_second_check(ref, g_cons, index, phono):
+    assert F.phono_transcr.v(word_in_verse(ref, g_cons, index)) == phono
+
+def test_phono_transcr_no_spurious_e_before_shin_inside_word():
+    #The same decoder error as ēšē for š, after a vowel or stress mark: mūēši for mūši.
+    vowel = "(?:[aeiouāēīūåə]\u030a?|')"
+    assert not [w for w in F.otype.s('word') if re.search(vowel + 'ēš', F.phono_transcr.v(w) or '')]
+
+def test_phono_transcr_article_takes_first_consonant():
+    #aš + šabbēləm, not a + ššabbēləm
+    assert not [w for w in F.otype.s('word') if F.lex.v(w) == 'H' and F.phono_transcr.v(w) == 'a'
+                and re.match(r'(.)\1', F.phono_transcr.v(w + 1) or '')]
 
 #Decoding errors in phono_transcr corrected against the printed page (data version 7.5.1)
 #See scripts/print_corrections/phono_print_corrections.tsv.

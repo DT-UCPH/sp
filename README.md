@@ -100,6 +100,9 @@ Version
 - 7.3.0 October 2026 text correction in Exodus 19:24 (K corrected to LK), addition of missing g_lex of H in Genesis 17:13.
 - 7.4.0 November 2026 corrections in Genesis following Schorch, *Die Vokale des Gesetzes* I (2004): verbal stem, lexeme, part of speech, person/gender/number, and consistency of ETCBC_parsing with g_vbs (see scripts/make_7_4_0.py). The new feature grammar_note gives, for every changed word, the page in Schorch where the reason for the change is found.
 - 7.4.1 November 2026 phono_transcr: 429 of the 1,099 unreadable glyphs (U+FFFD) from the decoding of the Ben-Hayyim scan filled in from identical words elsewhere (see scripts/make_7_4_1.py). The other 670 are listed with their place in the scan in review/phono_fffd_7.4.1.tsv.
+- 7.5.0 November 2026 addition of the readings of Florentin and Tal (2024) where they differ from our text: var_ft_utf8, var_ft, var_ft_type, var_ft_span and verse_ft (see scripts/make_7_5_0.py).
+- 7.5.1 December 2026 phono_transcr: decoding errors corrected against the printed page of Ben-Hayyim (see scripts/make_7_5_1.py).
+- 7.5.2 January 2027 phono_transcr: the 670 glyphs that were still unreadable in 7.4.1 read by eye in the scan (column 'reading' of review/phono_fffd_7.4.1.tsv) and filled in. Only the second L>MR in Genesis 48:20, which is not in the print, keeps U+FFFD. In addition, 217 words corrected after a check in the scan, mostly a spurious ē before š and the division between article and noun (review/phono_corrections_7.5.2.tsv). Other errors noticed in neighbouring words are listed in review/phono_fffd_7.4.1_side.tsv (see scripts/make_7_5_2.py).
 
 ### Features
 Currently, the following features exist for all books.

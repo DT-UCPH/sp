@@ -1,0 +1,218 @@
+node	book	chapter	verse	g_cons	old	new	note
+407553	Genesis	5	1	B	a	af	print afdēmot; f belongs to the preposition, cf. Gen 5:3 af + dēmūtu
+407554	Genesis	5	1	DMWT	fdēmot	dēmot	print afdēmot; f belongs to the preposition, cf. Gen 5:3 af + dēmūtu
+410159	Genesis	10	18	>T	wit	it	print wit; w belongs to the conjunction (node 410158)
+426445	Genesis	38	2	JR>	wyēre	yēre	print wyēre; w belongs to the conjunction (node 426444)
+430434	Genesis	43	34	MF>T	mā̊'ēšāt	mā̊'šāt	print mimmā̊'šāt; spurious ē before š
+431836	Genesis	46	16	BNJ	ā̊ni	bā̊ni	print wbā̊ni, w and b run together; b restored
+409022	Genesis	8	4	H	a	at	division only: the article takes the first of the two consonants, as elsewhere in the data
+409023	Genesis	8	4	TBH	ttība	tība	division only: the article takes the first of the two consonants, as elsewhere in the data
+411967	Genesis	14	13	H	a	af	division only: the article takes the first of the two consonants, as elsewhere in the data
+411968	Genesis	14	13	PLJV	ffēləṭ	fēləṭ	division only: the article takes the first of the two consonants, as elsewhere in the data
+412538	Genesis	15	20	H	a	af	division only: the article takes the first of the two consonants, as elsewhere in the data
+412539	Genesis	15	20	PRZJ	ffērizzi	fērizzi	division only: the article takes the first of the two consonants, as elsewhere in the data
+416920	Genesis	24	14	H	a	an	division only: the article takes the first of the two consonants, as elsewhere in the data
+416921	Genesis	24	14	N<RH	nnā:ra	nā:ra	division only: the article takes the first of the two consonants, as elsewhere in the data
+420220	Genesis	28	11	H	a	aš	division only: the article takes the first of the two consonants, as elsewhere in the data
+420221	Genesis	28	11	CMC	ššīməš	šīməš	division only: the article takes the first of the two consonants, as elsewhere in the data
+424644	Genesis	35	1	H	a	an	division only: the article takes the first of the two consonants, as elsewhere in the data
+424645	Genesis	35	1	NR>H	nnirrā̊ʾi	nirrā̊ʾi	division only: the article takes the first of the two consonants, as elsewhere in the data
+439810	Exodus	9	31	H	a	af	division only: the article takes the first of the two consonants, as elsewhere in the data
+439811	Exodus	9	31	PCTH	ffišta	fišta	division only: the article takes the first of the two consonants, as elsewhere in the data
+448322	Exodus	23	23	H	a	af	division only: the article takes the first of the two consonants, as elsewhere in the data
+448323	Exodus	23	23	PRZJ	ffērizzi	fērizzi	division only: the article takes the first of the two consonants, as elsewhere in the data
+449296	Exodus	25	26	H	a	af	division only: the article takes the first of the two consonants, as elsewhere in the data
+449297	Exodus	25	26	P>WT	ffāʾot	fāʾot	division only: the article takes the first of the two consonants, as elsewhere in the data
+452662	Exodus	30	14	H	a	af	division only: the article takes the first of the two consonants, as elsewhere in the data
+452663	Exodus	30	14	PQDJM	ffēqādəm	fēqādəm	division only: the article takes the first of the two consonants, as elsewhere in the data
+454261	Exodus	33	4	H	a	ar	division only: the article takes the first of the two consonants, as elsewhere in the data
+454262	Exodus	33	4	R<	rra	ra	division only: the article takes the first of the two consonants, as elsewhere in the data
+458361	Exodus	39	25	H	a	af	division only: the article takes the first of the two consonants, as elsewhere in the data
+458362	Exodus	39	25	P<MWNJM	ffāmmūnəm	fāmmūnəm	division only: the article takes the first of the two consonants, as elsewhere in the data
+477397	Numbers	2	24	H	a	af	division only: the article takes the first of the two consonants, as elsewhere in the data
+477398	Numbers	2	24	PQDJM	ffēqādəm	fēqādəm	division only: the article takes the first of the two consonants, as elsewhere in the data
+478416	Numbers	3	51	H	a	af	division only: the article takes the first of the two consonants, as elsewhere in the data
+478417	Numbers	3	51	PDWJM	ffid'wīm	fid'wīm	division only: the article takes the first of the two consonants, as elsewhere in the data
+493325	Numbers	26	5	H	a	af	division only: the article takes the first of the two consonants, as elsewhere in the data
+493326	Numbers	26	5	PLW>J	ffilluwwi	filluwwi	division only: the article takes the first of the two consonants, as elsewhere in the data
+519537	Deuteronomy	32	49	H	a	az	division only: the article takes the first of the two consonants, as elsewhere in the data
+519538	Deuteronomy	32	49	ZH	zze	ze	division only: the article takes the first of the two consonants, as elsewhere in the data
+439821	Exodus	9	31	H	am	af	print waffišta
+439822	Exodus	9	31	PCTH	šta	fišta	print waffišta
+449570	Exodus	26	3	JRJ<WT	yāriyyot	yā̊riyyot	print checked, p. 429
+449572	Exodus	26	3	XBRWT	ābērot	ā̊bērot	print checked, p. 429
+449573	Exodus	26	3	>XT	āt	ʿāt	print checked, p. 429
+449574	Exodus	26	3	>L	a	al	print checked, p. 429
+449575	Exodus	26	3	>XT	āt	ʿāt	print checked, p. 429
+449609	Exodus	26	4	MXBRT	ammābēråt	ammā̊bēråt	print checked, p. 429
+449626	Exodus	26	5	JRJ<H	yāriyya	yā̊riyya	print checked, p. 429
+452634	Exodus	30	13	H	ʿā̊:b	ʿā̊	division only: b belongs to <BR, cf. Gen 10:17 ʿā + :rūqi
+452635	Exodus	30	13	<BR	år	:bår	division only: b belongs to <BR, cf. Gen 10:17 ʿā + :rūqi
+452659	Exodus	30	14	H	ʿā̊:b	ʿā̊	division only: b belongs to <BR, cf. Gen 10:17 ʿā + :rūqi
+452660	Exodus	30	14	<BR	år	:bår	division only: b belongs to <BR, cf. Gen 10:17 ʿā + :rūqi
+457760	Exodus	38	26	H	ʿā̊:b	ʿā̊	division only: b belongs to <BR, cf. Gen 10:17 ʿā + :rūqi
+457761	Exodus	38	26	<BR	år	:bår	division only: b belongs to <BR, cf. Gen 10:17 ʿā + :rūqi
+505903	Deuteronomy	9	3	H	ʿā̊:b	ʿā̊	division only: b belongs to <BR, cf. Gen 10:17 ʿā + :rūqi
+505904	Deuteronomy	9	3	<BR	år	:bår	division only: b belongs to <BR, cf. Gen 10:17 ʿā + :rūqi
+518093	Deuteronomy	31	3	H	ʿā̊b	ʿā̊	division only: b belongs to <BR, cf. Gen 10:17 ʿā + :rūqi
+518094	Deuteronomy	31	3	<BR	år	bår	division only: b belongs to <BR, cf. Gen 10:17 ʿā + :rūqi
+518112	Deuteronomy	31	3	H	ʿā̊b	ʿā̊	division only: b belongs to <BR, cf. Gen 10:17 ʿā + :rūqi
+518113	Deuteronomy	31	3	<BR	år	bår	division only: b belongs to <BR, cf. Gen 10:17 ʿā + :rūqi
+454266	Exodus	33	4	JT>BLW	yētābā̊lu	yētā̊bā̊lu	print yētā̊bā̊lu, p. 437
+454270	Exodus	33	4	>JC	īs	īš	print has īs (p. 437), a misprint for īš
+496556	Numbers	31	20	KLJ	kīii	kīli	print kīli, p. 512; l read as i
+498045	Numbers	32	40	MNCH	mā̊nā̊ēši	mā̊nā̊ši	print mā̊nā̊ši, p. 514; spurious ē before š
+505166	Deuteronomy	7	13	BRKK	arrēkåk	barrēkåk	print wbarrēkåk, p. 528, w and b overlap; b restored
+505838	Deuteronomy	8	20	GWJM	guwəm	guwwəm	print has kagguwəm with one w (p. 529), taken as a misprint for guwwəm
+484131	Numbers	11	26	B	b	bam	restored: the print is garbled here (p. 490, overprinted); bammā̊ni as earlier in this verse and in Num 11:27
+484132	Numbers	11	26	MXNH	ammai	mā̊ni	restored: the print is garbled here (p. 490, overprinted); bammā̊ni as earlier in this verse and in Num 11:27
+484117	Numbers	11	26	<LJHM	ʿāiīyyimma	ʿālīyyimma	print ʿālīyyimma, p. 490; l read as i
+426765	Genesis	38	19	TLBC	tilbåēš	tilbåš	print checked, p. 389; spurious ē before š
+427250	Genesis	39	11	>JC	īēš	īš	print checked, p. 390; spurious ē before š
+427313	Genesis	39	14	CKB	iēškåb	iškåb	print checked, p. 390; spurious ē before š
+427507	Genesis	40	1	MCQH	maēšqi	mašqi	print checked, p. 390; spurious ē before š
+427581	Genesis	40	5	MCQH	maēšqi	mašqi	print checked, p. 390; spurious ē before š
+427677	Genesis	40	10	>CKLTJH	iēškūlūtiyya	iškūlūtiyya	print checked, p. 391; spurious ē before š
+427710	Genesis	40	12	H	aēš	aš	print checked, p. 391; spurious ē before š
+427843	Genesis	40	19	CLCT	šēlā̊ēšåt	šēlā̊šåt	print checked, p. 391; spurious ē before š
+427929	Genesis	40	23	MCQJM	maēšqəm	mašqəm	print checked, p. 391; spurious ē before š
+428000	Genesis	41	4	BFR	bā̊ēšår	bā̊šår	print checked, p. 391; spurious ē before š
+428714	Genesis	41	43	MCNH	maēšni	mašni	print checked, p. 392; spurious ē before š
+429081	Genesis	42	5	JFR>L	yiēšrā̊ʾəl	yišrā̊ʾəl	print checked, p. 393; spurious ē before š
+429812	Genesis	43	5	>JC	ʾīēš	ʾīš	print checked, p. 394; spurious ē before š
+430086	Genesis	43	17	>JC	ʾīēš	ʾīš	print checked, p. 395; spurious ē before š
+430133	Genesis	43	19	>JC	ʾīēš	ʾīš	print checked, p. 395; spurious ē before š
+431175	Genesis	45	6	XRJC	irrəēš	irrəš	print checked, p. 397; spurious ē before š
+431728	Genesis	46	8	JFR>L	yiēšrā̊ʾəl	yišrā̊ʾəl	print checked, p. 398; spurious ē before š
+432040	Genesis	46	29	JFR>L	yištā̊ʾəl	yišrā̊ʾəl	print checked, p. 398
+435336	Exodus	3	6	>LHJ	ēiuwwi	ēluwwi	print checked, p. 404
+436051	Exodus	4	14	MCH	mūēši	mūši	print checked, p. 406; spurious ē before š
+436343	Exodus	4	28	MCH	mūēši	mūši	print checked, p. 406; spurious ē before š
+439131	Exodus	9	7	JFR>L	yištā̊ʾəl	yišrā̊ʾəl	print checked, p. 411
+440609	Exodus	10	25	MCH	mūēši	mūši	print checked, p. 413; spurious ē before š
+440715	Exodus	11	1	GRC	garrəēš	garrəš	print checked, p. 414; spurious ē before š
+441087	Exodus	12	3	>JC	īēš	īš	print checked, p. 414; spurious ē before š
+441312	Exodus	12	13	MCXJT	mā̊'ēšīt	mā̊'šīt	print checked, p. 415; spurious ē before š
+441358	Exodus	12	15	NPC	nā̊fəēš	nā̊fəš	print checked, p. 415; spurious ē before š
+441489	Exodus	12	20	MWCBTJKM	mūēšā̊būtīkimma	mūšā̊būtīkimma	print checked, p. 415; spurious ē before š
+442506	Exodus	13	18	JFR>L	yišrā̊ʾə1	yišrā̊ʾəl	print checked, p. 417
+442836	Exodus	14	13	MCH	mūēši	mūši	print checked, p. 417; spurious ē before š
+443237	Exodus	14	30	JFR>L	yiēšrā̊ʾəl	yišrā̊ʾəl	print checked, p. 418; spurious ē before š
+443270	Exodus	14	31	MCH	mūēši	mūši	print checked, p. 418; spurious ē before š
+443289	Exodus	15	1	>CJRW	ā̊ēšīru	ā̊šīru	print checked, p. 418; spurious ē before š
+443722	Exodus	16	1	XDC	ā̊dəēš	ā̊dəš	print checked, p. 419; spurious ē before š
+444745	Exodus	17	13	JHWC<	yēʾūēša	yēʾūša	print checked, p. 421; spurious ē before š
+444834	Exodus	18	2	MCH	mūēši	mūši	print checked, p. 421; spurious ē before š
+446409	Exodus	20	17	CMC	šīməēš	šīməš	print checked, p. 423; spurious ē before š
+447187	Exodus	21	22	>NCJM	ēnā̊ēšəm	ēnā̊šəm	print checked, p. 425; spurious ē before š
+447955	Exodus	23	1	TCJT	tā̊ēšət	tā̊šət	print checked, p. 426; spurious ē before š
+448285	Exodus	23	22	TCM<W	tiēšmāʾu	tišmāʾu	print checked, p. 427; spurious ē before š
+448876	Exodus	24	17	JFR>L	yiēšrā̊ʾəl	yišrā̊ʾəl	print checked, p. 428; spurious ē before š
+449243	Exodus	25	22	JFR>L	sraəl	yišrā̊ʾəl	print checked, p. 428
+449284	Exodus	25	26	<FJT	aēššītå	aššītå	print checked, p. 428; spurious ē before š
+449343	Exodus	25	29	QFTJW	qaēššūto	qaššūto	print checked, p. 428; spurious ē before š
+449400	Exodus	25	33	CLCH	šēlā̊ēša	šēlā̊ša	print checked, p. 429; spurious ē before š
+449691	Exodus	26	8	<CTH	aēšti	ašti	print checked, p. 429; spurious ē before š
+449861	Exodus	26	17	QRC	aqqēråēš	aqqēråš	print checked, p. 429; spurious ē before š
+450088	Exodus	26	30	MCPVW	maēšfā̊ṭu	mašfā̊ṭu	print checked, p. 430; spurious ē before š
+452324	Exodus	29	32	BFR	bā̊ēšår	bā̊šår	print checked, p. 434; spurious ē before š
+452418	Exodus	29	36	MCXT	mā̊ēšā̊ttå	mā̊šā̊ttå	print checked, p. 434; spurious ē before š
+452461	Exodus	29	39	KBF	kā̊båēš	kā̊båš	print checked, p. 434; spurious ē before š
+452919	Exodus	30	29	JQDC	yiqqåddåēš	yiqqåddåš	print checked, p. 435; spurious ē before š
+452928	Exodus	30	30	QDCT	qaddiēštå	qaddištå	print checked, p. 435; spurious ē before š
+453118	Exodus	31	5	XRCT	ā̊rr9šət	ā̊rrēšət	print has ā̊rrešət (p. 435), short e with a dot below, taken as a misprint for ā̊rrēšət
+453329	Exodus	31	16	JFR>L	yišrā̊ʾəi	yišrā̊ʾəl	print checked, p. 436
+455248	Exodus	34	29	MCH	mūēši	mūši	print checked, p. 439; spurious ē before š
+455677	Exodus	35	18	MCKN	maēškån	maškån	print checked, p. 439; spurious ē before š
+455714	Exodus	35	20	JFR>L	yišrāʾəl	yišrā̊ʾəl	print checked, p. 439
+456380	Exodus	36	14	<CTH	ʿaēšti	ʿašti	print checked, p. 441; spurious ē before š
+456791	Exodus	36	38	R>CJHM	rā̊ēšīyyimma	rā̊šīyyimma	print checked, p. 441; spurious ē before š
+456933	Exodus	37	8	M	miēš	miš	print checked, p. 442; spurious ē before š
+457527	Exodus	38	14	CLCH	šēlā̊ēša	šēlā̊ša	print checked, p. 443; spurious ē before š
+458498	Exodus	39	32	MCH	mūēši	mūši	print checked, p. 444; spurious ē before š
+461642	Leviticus	5	21	NPC	nā̊fəēš	nā̊fəš	print checked, p. 450; spurious ē before š
+461677	Leviticus	5	22	CQR	aēšqår	ašqår	print checked, p. 451; spurious ē before š
+461749	Leviticus	5	25	>CMW	ā̊ēšā̊mu	ā̊šā̊mu	print checked, p. 451; spurious ē before š
+461904	Leviticus	6	6	>C	aēš	aš	print checked, p. 451; spurious ē before š
+462015	Leviticus	6	12	MCH	mūēši	mūši	print checked, p. 451; spurious ē before š
+462127	Leviticus	6	19	QDWC	qādoēš	qādoš	print checked, p. 451; spurious ē before š
+463076	Leviticus	8	10	MCH	mūēši	mūši	print checked, p. 453; spurious ē before š
+463287	Leviticus	8	19	MCH	mūēši	mūši	print checked, p. 453; spurious ē before š
+463575	Leviticus	8	30	MCXH	mā̊'ēšā	mā̊'šā	print checked, p. 454; spurious ē before š
+463713	Leviticus	8	35	MCMRT	maēšmā̊rət	mašmā̊rət	print checked, p. 454; spurious ē before š
+463822	Leviticus	9	5	MCH	mūēši	mūši	print checked, p. 454; spurious ē before š
+464107	Leviticus	9	19	H	aēš	aš	print checked, p. 455; spurious ē before š
+464382	Leviticus	10	6	H	aēš	aš	print checked, p. 455; spurious ē before š
+464618	Leviticus	10	17	QDC	qā̊dəēš	qā̊dəš	print checked, p. 455; spurious ē before š
+465639	Leviticus	12	5	TCB	tiēššåb	tiššåb	print checked, p. 457; spurious ē before š
+465959	Leviticus	13	10	BFR	bā̊ēšår	bā̊šår	print checked, p. 458; spurious ē before š
+465962	Leviticus	13	10	F>T	aš'ēšāt	aš'šāt	print checked, p. 458; spurious ē before š
+466185	Leviticus	13	23	PFTH	fā̊ēšā̊tå	fā̊šā̊tå	print checked, p. 458; spurious ē before š
+466358	Leviticus	13	30	R>C	rēʾoēš	rēʾoš	print checked, p. 458; spurious ē before š
+466652	Leviticus	13	45	FPM	aēšfåm	ašfåm	print checked, p. 459; spurious ē before š
+468290	Leviticus	15	2	>JC	īēš	īš	print checked, p. 461; spurious ē before š
+468740	Leviticus	15	24	MCKB	maēškåb	maškåb	print checked, p. 462; spurious ē before š
+471307	Leviticus	20	9	>JC	īēš	īš	print checked, p. 466; spurious ē before š
+471481	Leviticus	20	18	JCKB	yiēškåb	yiškåb	print checked, p. 467; spurious ē before š
+471709	Leviticus	21	1	NPC	nā̊fəēš	nā̊fəš	print checked, p. 467; spurious ē before š
+471760	Leviticus	21	5	R>CM	rēʾūēšimma	rēʾūšimma	print checked, p. 467; spurious ē before š
+474049	Leviticus	25	11	XMCJM	ʾēmiēššəm	ʾēmiššəm	print checked, p. 471; spurious ē before š
+474609	Leviticus	25	44	GWJM	gowwəm	guwwəm	print checked, p. 472
+475772	Leviticus	27	8	TFJG	taēššəg	taššəg	print checked, p. 475; spurious ē before š
+476429	Numbers	1	17	MCH	mūēši	mūši	print checked, p. 476; spurious ē before š
+476597	Numbers	1	26	MCPXWTM	maēšfūttimma	mašfūttimma	print checked, p. 476; spurious ē before š
+477146	Numbers	2	5	JFFKR	yā̊šīēšā̊kår	yā̊šīšā̊kår	print checked, p. 477; spurious ē before š
+477228	Numbers	2	11	CCH	šiēšša	šišša	print checked, p. 478; spurious ē before š
+477558	Numbers	2	34	MCH	mūēši	mūši	print checked, p. 478; spurious ē before š
+477670	Numbers	3	7	MCMRT	maēšmā̊rət	mašmā̊rət	print checked, p. 478; spurious ē before š
+477819	Numbers	3	15	XDC	ā̊dəēš	ā̊dəš	print checked, p. 479; spurious ē before š
+478002	Numbers	3	28	XDC	ā̊dəēš	ā̊dəš	print checked, p. 479; spurious ē before š
+478035	Numbers	3	31	MCMRTM	maēšmårtimma	mašmårtimma	print checked, p. 479; spurious ē before š
+478161	Numbers	3	38	MCKN	maēškån	maškån	print checked, p. 479; spurious ē before š
+479901	Numbers	5	24	HCQH	ā̊ēšqå	ā̊šqå	print checked, p. 482; spurious ē before š
+481266	Numbers	7	47	XMCH	ēmiēšša	ēmišša	print checked, p. 485; spurious ē before š
+483984	Numbers	11	21	CC	šaēš	šaš	print checked, p. 490; spurious ē before š
+484994	Numbers	13	24	JFR>L	yišrāʾəl	yišrā̊ʾəl	print checked, p. 491
+485724	Numbers	14	18	NF>	nā̊ēša	nā̊ša	print checked, p. 493; spurious ē before š
+485877	Numbers	14	26	MCH	mūēši	mūši	print checked, p. 493; spurious ē before š
+486184	Numbers	14	41	MCH	mūēši	mūši	print checked, p. 493; spurious ē before š
+486837	Numbers	15	32	MQCC	amqaššəēš	amqaššəš	print checked, p. 494; spurious ē before š
+487464	Numbers	16	25	JFR>L	yišrāʾəl	yišrā̊ʾəl	print checked, p. 496
+487681	Numbers	16	35	>JC	īēš	īš	print checked, p. 496; spurious ē before š
+487884	Numbers	17	11	MCH	mūēši	mūši	print checked, p. 496; spurious ē before š
+488008	Numbers	17	17	JFR>L	yiēšrā̊ʾəl	yišrā̊ʾəl	print checked, p. 496; spurious ē before š
+488233	Numbers	17	28	MCKN	maēškån	maškån	print checked, p. 497; spurious ē before š
+489029	Numbers	19	5	BFRH	bā̊ēšā̊rå	bā̊šā̊rå	print checked, p. 498; spurious ē before š
+489447	Numbers	19	22	NPC	nā̊fəēš	nā̊fəš	print checked, p. 499; spurious ē before š
+489466	Numbers	20	1	R>JCWN	rā̊ʾīēšon	rā̊ʾīšon	print checked, p. 499; spurious ē before š
+489616	Numbers	20	8	HCQJT	ā̊ēšqītå	ā̊šqītå	print checked, p. 499; spurious ē before š
+489918	Numbers	20	13	<FW	īēšåb	īšåb	print checked, p. 500; spurious ē before š
+490210	Numbers	20	28	JLBC	yalbəēš	yalbəš	print checked, p. 500; spurious ē before š
+490712	Numbers	21	20	MCH	mūēši	mūši	print checked, p. 501; spurious ē before š
+490968	Numbers	21	27	XCBWN	iēšbon	išbon	print checked, p. 501; spurious ē before š
+490978	Numbers	21	28	XCBWN	iēšbon	išbon	print checked, p. 502; spurious ē before š
+491115	Numbers	21	35	JJRCW	yīrā̊ēšu	yīrā̊šu	print checked, p. 502; spurious ē before š
+492852	Numbers	24	20	GWJM	gnwwəm	guwwəm	print checked, p. 505
+493159	Numbers	25	14	JFR>L	yirā̊ʾəl	yišrā̊ʾəl	print has yiřā̊ʾəl (p. 505), a misprint for yišrā̊ʾəl
+493338	Numbers	26	7	MCPXWT	maēš'fūt	maš'fūt	print checked, p. 506; spurious ē before š
+493438	Numbers	26	12	MCPXT	maēš'ft	maš'fēt	print checked, p. 506
+493571	Numbers	26	23	JFFKR	yā̊ēšīšā̊kår	yā̊šīšā̊kår	print checked, p. 506; spurious ē before š
+493713	Numbers	26	34	MNCH	mā̊nā̊ēši	mā̊nā̊ši	print checked, p. 506; spurious ē before š
+493889	Numbers	26	47	>CR	ā̊ēšər	ā̊šər	print checked, p. 507; spurious ē before š
+494487	Numbers	27	16	BFR	bā̊ēšår	bā̊šår	print checked, p. 508; spurious ē before š
+496172	Numbers	30	17	>JC	īēš	īš	print checked, p. 511; spurious ē before š
+498803	Numbers	34	1	MCH	mūēši	mūši	print checked, p. 515; spurious ē before š
+499112	Numbers	34	19	>NCJM	ʾēnā̊ēšəm	ʾēnā̊šəm	print checked, p. 516; spurious ē before š
+499146	Numbers	34	23	MNCH	mā̊nā̊ēši	mā̊nā̊ši	print checked, p. 516; spurious ē before š
+499652	Numbers	35	23	MBQC	mā̊baqqəēš	mā̊baqqəš	print checked, p. 517; spurious ē before š
+500171	Numbers	36	13	MCH	mūēši	mūši	print checked, p. 518; spurious ē before š
+500840	Deuteronomy	1	33	>C	aēš	aš	print checked, p. 520; spurious ē before š
+501597	Deuteronomy	2	24	RC	råēš	råš	print checked, p. 521; spurious ē before š
+501617	Deuteronomy	2	25	H	aēš	aš	print checked, p. 521; spurious ē before š
+501749	Deuteronomy	2	31	RC	råēš	råš	print checked, p. 522; spurious ē before š
+503049	Deuteronomy	4	23	HCMRW	iēššā̊mā̊ru	iššā̊mā̊ru	print checked, p. 524; spurious ē before š
+504633	Deuteronomy	6	12	HCMR	iēššā̊mår	iššā̊mår	print checked, p. 527; spurious ē before š
+507851	Deuteronomy	12	3	NTYTM	nåt1åṣtimma	nåttåṣtimma	print checked, p. 532
+510043	Deuteronomy	16	4	BFR	bā̊ēšår	bā̊šår	print checked, p. 536; spurious ē before š
+511203	Deuteronomy	18	15	TCM<WN	tiēš'mūn	tiš'mūn	print checked, p. 538; spurious ē before š
+513683	Deuteronomy	23	20	TCJK	taēššək	taššək	print checked, p. 543; spurious ē before š
